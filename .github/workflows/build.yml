@@ -28,6 +28,11 @@ jobs:
         with:
           channel: 'stable'
 
+      - name: Recreate Native Android Project
+        run: |
+          cd airtel_gx_manager
+          flutter create . --platforms=android --org=com.gicbroadband
+
       - name: Get Dependencies
         run: |
           cd airtel_gx_manager
