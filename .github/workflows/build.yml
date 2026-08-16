@@ -47,4 +47,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: GIC-Broadband-App
-          path: airtel_gx_manager/build/app/outputs/flutter-apk/app-release.apk
+          path: airtel_gx_manager/build/app/outputs/flutter-apk/*.apk
