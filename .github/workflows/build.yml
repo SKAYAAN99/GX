@@ -33,6 +33,10 @@ jobs:
           cd airtel_gx_manager
           flutter create . --platforms=android --org=com.gicbroadband
 
+      - name: Enable HTTP Cleartext Traffic
+        run: |
+          sed -i 's/<application/<application android:usesCleartextTraffic="true"/g' airtel_gx_manager/android/app/src/main/AndroidManifest.xml
+
       - name: Get Dependencies
         run: |
           cd airtel_gx_manager
